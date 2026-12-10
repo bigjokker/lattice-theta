@@ -58,7 +58,11 @@ exact certificates and independent replays:
   independently replayed ([Theorem S](docs/rank-four-theorem-s.md)).
 
 The original results remain: the determinant-23,716 counterexample with its
-all-level coset bijection and complete automorphism group {I, −I}, the
+all-level coset bijection (the lattice itself has complete automorphism group
+{I, −I}, while its two coset lattices are isometric to each other and to the
+lattice through a linear isometry of the larger lattice L + ℤξ that moves L:
+level 2 of the hierarchy in
+[the literature note](docs/rank-four-isospectrality-literature.md)), the
 low-rank parity classification, the classification of irreducible
 crystallographic root lattices in the stated normalization, and exact
 determinant-at-most-24 censuses through rank four. No literature-priority

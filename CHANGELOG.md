@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased
+
+- `docs/deferred-research.md`: the question "What replaces the indecomposability
+  criterion for P in rank four?" is answered for even lattices of odd
+  determinant from released results (Theorems 4, E and S): P holds if and
+  only if the lattice is indecomposable and has no automorphism squaring
+  to -I. It stays open for odd lattices and even determinant, where the
+  determinant-280 lattice shows that no condition on Aut(L) suffices.
+- `docs/deferred-research.md`: the first row and the last row cite the
+  author's preprint of 30 November 2026 on rank-four Kneser 2-neighbours
+  with equal theta series (doi:10.5281/zenodo.24702442). By its Theorem 1.1
+  the coset lattices of a level-four zero form a Conway-Sloane pair or a pair
+  of the 105 pencil; every level-four zero certified here is of Conway-Sloane
+  type, and whether the 105 pencil gives level-four zeros is not checked.
+- `README.md`: the sentence on the determinant-23,716 counterexample now
+  separates the lattice, whose complete automorphism group is {I, -I}, from
+  its two coset lattices, which are isometric to each other and to the
+  lattice (level 2 of the hierarchy). No mathematical result changes.
+
 ## 1.4.0 (2026-10-23)
 
 - The minus-type parity conjecture is proved at every determinant
