@@ -167,3 +167,5 @@ the version DOI to pin a specific release.
 
 This repository is released under the MIT License. See [LICENSE](LICENSE).
 The local reviews are not a claim of journal publication or formal peer review.
+
+Contact: wwwtim222@proton.me. Questions, corrections and literature references are welcome, by email or as a [GitHub issue](https://github.com/bigjokker/lattice-theta/issues).
