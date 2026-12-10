@@ -12,8 +12,9 @@
   author's preprint of 30 November 2026 on rank-four Kneser 2-neighbours
   with equal theta series (doi:10.5281/zenodo.24702442). By its Theorem 1.1
   the coset lattices of a level-four zero form a Conway-Sloane pair or a pair
-  of the 105 pencil; every level-four zero certified here is of Conway-Sloane
-  type, and whether the 105 pencil gives level-four zeros is not checked.
+  of the 105 pencil. The new worked example in `docs/level-four-105.md`
+  certifies a level-four zero of the latter kind at determinant 5,329 and
+  excludes every positive weight choice in the printed Conway-Sloane family.
 - `README.md`: the sentence on the determinant-23,716 counterexample now
   separates the lattice, whose complete automorphism group is {I, -I}, from
   its two coset lattices, which are isometric to each other and to the
